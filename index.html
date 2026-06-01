@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Erik Perez — Desarrollador</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+<div id="app">
+
+<aside id="sidebar">
+  <div class="sb-logo">
+    <div class="sb-logo-box">EP</div>
+    <div>
+      <div class="sb-logo-name">Erik Perez</div>
+      <div class="sb-logo-sub">DEV</div>
+    </div>
+  </div>
+
+  <nav id="sb-nav">
+    <button class="sb-nav-btn active" data-target="hero">
+      <div class="indicator"></div>
+      <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Inicio</span>
+      <svg class="sb-nav-chevron" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+    <button class="sb-nav-btn" data-target="about">
+      <div class="indicator"></div>
+      <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <span>Sobre Mí</span>
+      <svg class="sb-nav-chevron" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+    <button class="sb-nav-btn" data-target="projects">
+      <div class="indicator"></div>
+      <svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+      <span>Proyectos</span>
+      <svg class="sb-nav-chevron" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+    <button class="sb-nav-btn" data-target="contact">
+      <div class="indicator"></div>
+      <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      <span>Contacto</span>
+      <svg class="sb-nav-chevron" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </nav>
+
+  <div class="sb-bottom">
+    <div class="sb-status">
+      <div class="glow-dot"></div>
+      <span class="sb-status-txt">ESTADO: EN LÍNEA</span>
+    </div>
+    <div class="sb-socials">
+      <a href="#" class="sb-social" title="GitHub">
+        <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+      </a>
+      <a href="#" class="sb-social" title="LinkedIn">
+        <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+      </a>
+      <a href="#" class="sb-social" title="Email">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      </a>
+    </div>
+  </div>
+</aside>
+
+<button id="hamburger" aria-label="Toggle menu">
+  <svg id="ham-icon" viewBox="0 0 24 24"><line x1="3" y1="6"  x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+</button>
+
+<main id="main">
+
+  <section id="hero" class="grid-bg">
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+
+    <div class="hero-content">
+      <div class="hero-prompt">
+        <div class="hero-prompt-icon">
+          <svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+        </div>
+        <span class="hero-prompt-txt">
+          <span class="p-user">user@erik-perez</spaProyectosn><span class="p-sep">:</span><span class="p-path">~</span><span class="p-sep">$</span>
+        </span>
+      </div>
+
+      <h1 class="hero-h1">Hola<span class="ul">_</span>Mundo<span class="dot">.</span></h1>
+
+      <h2 class="hero-h2">Soy <span class="name">Erik Perez</span><span class="blink">|</span></h2>
+
+      <div class="hero-role">
+        <span class="comment">// </span><span id="typed-role"></span><span class="blink">▌</span>
+      </div>
+
+      <p class="hero-sub"> Estudiante de programación apasionado por el desarrollo web y la creación de aplicaciones modernas. Me gusta construir proyectos funcionales, aprender nuevas tecnologías y mejorar constantemente mis habilidades como desarrollador. </p>
+
+      <div class="hero-btns">
+        <a class="btn-primary" href="public/Erik-Perez-CV.pdf" download aria-label="Descargar CV de Erik Perez" style="text-decoration:none; display:inline-flex; align-items:center; gap:8px;">
+          <svg viewBox="0 0 24 24"><path d="M12 3v12"/><polyline points="5 12 12 19 19 12"/><path d="M5 21h14"/></svg>
+          <span>Descargar CV</span>
+        </a>
+        <button class="btn-primary" onclick="scrollTo('projects')">
+          <span>Ver Proyectos</span>
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+        <button class="btn-ghost" onclick="scrollTo('contact')">Contactarme</button>
+      </div>
+
+      <div class="hero-stats">
+        <div><div class="stat-n">1+</div><div class="stat-l">Proyectos</div></div>
+        <div><div class="stat-n">6+</div><div class="stat-l">Tecnologías</div></div>
+        <div><div class="stat-n">100%</div><div class="stat-l">Aprendizaje</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="section-tag reveal">
+      <span class="section-tag-txt">// 01. SOBRE MÍ</span>
+      <div class="section-tag-line"></div>
+    </div>
+    <h2 class="section-title reveal">Quién Soy</h2>
+
+    <div class="about-grid">
+      <div>
+       <div class="about-readme reveal reveal-d1"> <div class="about-readme-tag">sobre-mi.md</div> <p> ¡Hola! Soy Erik Nicolas Perez Poo, estudiante de programación de San Martín de los Andes, Neuquén, Argentina. Me apasiona el desarrollo web y la creación de aplicaciones modernas y funcionales. </p> </div>
+        <div class="about-body reveal reveal-d2">
+  <p>
+    Actualmente estoy aprendiendo tecnologías como HTML, CSS,
+    JavaScript, Python, PHP, Node.js y Laravel en la escuela,
+    mientras desarrollo proyectos personales y trabajos grupales.
+  </p>
+
+  <p>
+    Me interesa especialmente el desarrollo frontend,
+    el diseño de interfaces modernas y la creación
+    de aplicaciones útiles que ayuden a las personas.
+    Disfruto experimentar con nuevas ideas y seguir mejorando
+    como desarrollador cada día.
+  </p>
+</div>
+      </div>
+
+      <div>
+        <div class="info-tile reveal reveal-d1">
+          <div class="info-tile-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><div class="info-tile-label">UBICACIÓN</div><div class="info-tile-val">San Martín de los Andes, Neuquén, Argentina</div></div>
+        </div>
+        <div class="info-tile reveal reveal-d2">
+          <div class="info-tile-icon"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div>
+          <div><div class="info-tile-label">MOTIVADO POR</div><div class="info-tile-val">Café &amp; curiosidad</div></div>
+        </div>
+        <div class="info-tile reveal reveal-d3">
+          <div class="info-tile-icon"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+          <div><div class="info-tile-label">EDUCACIÓN</div><div class="info-tile-val">Estudiante de Programación</div></div>
+        </div>
+
+
+        <div class="terminal-block reveal reveal-d5">
+          <div class="terminal-dots">
+            <span class="d-r">●</span> <span class="d-y">●</span> <span class="d-g">●</span>
+            <span class="d-lbl">intereses.txt</span>
+          </div>
+          <div class="t-cmd">cat intereses.txt</div>
+          <div class="t-line">&gt; Contribuciones Open Source</div>
+          <div class="t-line">&gt; Diseño y Arquitectura de Sistemas</div>
+          <div class="t-line">&gt; DevOps y Pipelines CI/CD</div>
+          <div class="t-line">&gt; Desarrollo Nativo en la Nube</div>
+          <div class="t-line">&gt; Ingeniería de Rendimiento</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-tag reveal">
+      <span class="section-tag-txt">// 02. PROYECTOS</span>
+      <div class="section-tag-line"></div>
+    </div>
+    <h2 class="section-title reveal">Cosas que he construido</h2>
+
+    <div class="projects-grid" id="projects-grid">
+      </div>
+
+    <div class="skills-marquee reveal">
+      <div class="marquee-window">
+        <div class="logos-track" id="skills-carousel"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-tag reveal">
+      <span class="section-tag-txt">// 04. CONTACTO</span>
+      <div class="section-tag-line"></div>
+    </div>
+    <h2 class="section-title reveal">Hablemos</h2>
+
+    <div class="contact-grid">
+      <div class="reveal reveal-d1">
+        <p class="contact-body">
+          ¿Tenés un proyecto en mente? ¿Buscás colaborar o simplemente querés saludar?
+          Mi bandeja de entrada siempre está abierta — te responderé lo antes posible.
+        </p>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div><div class="contact-info-label">EMAIL</div><div class="contact-info-val">erikperez@epet12smandes.edu.ar</div></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><div class="contact-info-label">UBICACIÓN</div><div class="contact-info-val">San Martín de los Andes, Arg</div></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></div>
+          <div><div class="contact-info-label">GITHUB</div><div class="contact-info-val">github.com/ErikPerezAI</div></div>
+        </div>
+      </div>
+
+      <div class="contact-form reveal reveal-d2">
+        <div class="form-tag">// ENVIAR_MENSAJE</div>
+        <div class="form-row">
+          <div>
+            <label class="form-label">NOMBRE *</label>
+            <input id="f-name" type="text" placeholder="Juan Pérez" />
+          </div>
+          <div>
+            <label class="form-label">EMAIL *</label>
+            <input id="f-email" type="email" placeholder="juan@example.com" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">ASUNTO</label>
+          <input id="f-subject" type="text" placeholder="Consulta sobre proyecto..." />
+        </div>
+        <div class="form-group">
+          <label class="form-label">MENSAJE *</label>
+          <textarea id="f-msg" rows="5" placeholder="Hola Erik, me encantaría hablar sobre..."></textarea>
+        </div>
+        <div class="form-submit">
+          <div class="form-success" id="form-success">
+            <span>✓</span> ¡Mensaje enviado con éxito!
+          </div>
+          <button class="btn-primary" id="form-btn" style="width:100%;justify-content:center">
+            <svg viewBox="0 0 24 24" style="width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            <span>Enviar Mensaje</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer reveal">
+      <span><span class="ac">erik_perez</span> © <span id="year"></span> — construido con <span class="hl">HTML</span> + <span class="hl">CSS</span> + <span class="hl">JS</span></span>
+      <span>Diseñado &amp; desarrollado con <span class="ac">♥</span></span>
+    </div>
+  </section>
+
+</main><nav id="mobile-nav">
+  <div class="mob-nav-inner">
+    <button class="mob-nav-btn active" data-target="hero">
+      <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      Inicio
+    </button>
+    <button class="mob-nav-btn" data-target="about">
+      <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      Sobre Mí
+    </button>
+    <button class="mob-nav-btn" data-target="projects">
+      <svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+      Proyectos y Habilidades
+    </button>
+    <button class="mob-nav-btn" data-target="contact">
+      <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      Contacto
+    </button>
+  </div>
+</nav>
+
+</div><script src="./script/app.js"></script>
+</body>
+</html>
